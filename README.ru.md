@@ -1,4 +1,4 @@
-![OpenCode Spices](assets/banner.svg)
+![OpenCode Spices](assets/ru-banner.png)
 
 [English](README.md) · **Русский**
 
