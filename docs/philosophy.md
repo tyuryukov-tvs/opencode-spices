@@ -2,7 +2,11 @@
 
 [Home](../README.md) · [Русский](philosophy.ru.md)
 
-OpenCode Spices seeks high-leverage improvements rather than change for its own sake.
+## Make every improvement earn its place
+
+Your time is valuable. A new feature is only useful if it makes your work better. We look for the few changes that remove the most friction, measure their effect and stop when the outcome is sufficient.
+
+## Engineering principles
 
 | Principle | Engineering practice |
 |---|---|
