@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330"><rect width="1200" height="330" rx="22" fill="#191917"/><g transform="translate(55 65)" fill="none" stroke="#f5f5f4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M65 20 L15 100 L65 180 M195 20 L245 100 L195 180"/></g><g fill="#f59e0b"><circle cx="167" cy="105" r="10"/><circle cx="201" cy="154" r="13"/><circle cx="146" cy="188" r="7"/><circle cx="187" cy="229" r="9"/></g><circle cx="213" cy="87" r="6" fill="#ef4444"/><circle cx="149" cy="146" r="8" fill="#84cc16"/><g font-family="system-ui, sans-serif"><text x="355" y="123" font-size="64" font-weight="700" fill="#fafaf9">OpenCode <tspan fill="#f59e0b">Spices</tspan></text><text x="358" y="184" font-size="32" fill="#fafaf9">Small additions. Big difference.</text><text x="358" y="232" font-size="20" fill="#a8a29e">PLUGINS · PATCHES · PERFORMANCE · KNOWLEDGE</text><text x="358" y="273" font-size="18" fill="#a8a29e">Independent community initiative</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+<rect x="1" y="1" width="1198" height="328" rx="24" fill="#faf9f6" stroke="#e9e6df"/>
+<g font-family="system-ui, -apple-system, sans-serif">
+<text x="76" y="66" font-size="15" letter-spacing="3" fill="#777a73">INDEPENDENT ENGINEERING INITIATIVE</text>
+<text x="72" y="155" font-size="68" font-weight="600" letter-spacing="-3" fill="#292d2b">OpenCode <tspan fill="#a36e37">Spices</tspan></text>
+<text x="77" y="209" font-size="29" font-weight="400" letter-spacing="-.5" fill="#515650">Small additions. Big difference.</text>
+<text x="78" y="279" font-size="17" letter-spacing="1.1" fill="#777a73">Plugins · Patches · Performance · Knowledge</text>
+</g>
+<g transform="translate(995 165)">
+<path d="M-67 -47 L-108 0 L-67 47 M67 -47 L108 0 L67 47" fill="none" stroke="#666e65" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="-24" cy="18" r="9" fill="#b48b54"/><circle cx="15" cy="-15" r="12" fill="#879783"/><circle cx="34" cy="27" r="6" fill="#bc8a78"/><circle cx="-13" cy="-43" r="5" fill="#c6a16c"/><circle cx="4" cy="53" r="4" fill="#a6ad98"/>
+</g></svg>
