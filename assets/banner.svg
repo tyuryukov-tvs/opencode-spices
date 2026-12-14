@@ -1,12 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
-<rect x="1" y="1" width="1198" height="328" rx="24" fill="#faf9f6" stroke="#e9e6df"/>
-<g font-family="system-ui, -apple-system, sans-serif">
-<text x="76" y="66" font-size="15" letter-spacing="3" fill="#777a73">INDEPENDENT ENGINEERING INITIATIVE</text>
-<text x="72" y="155" font-size="68" font-weight="600" letter-spacing="-3" fill="#292d2b">OpenCode <tspan fill="#a36e37">Spices</tspan></text>
-<text x="77" y="209" font-size="29" font-weight="400" letter-spacing="-.5" fill="#515650">Small additions. Big difference.</text>
-<text x="78" y="279" font-size="17" letter-spacing="1.1" fill="#777a73">Plugins · Patches · Performance · Knowledge</text>
+<rect x="1" y="1" width="1198" height="328" rx="22" fill="#ffffff" stroke="#dbe2ea"/>
+<g font-family="system-ui,-apple-system,sans-serif">
+<text x="72" y="62" font-size="17" font-weight="600" letter-spacing="2.2" fill="#475569">INDEPENDENT ENGINEERING</text>
+<text x="68" y="146" font-size="72" font-weight="650" letter-spacing="-3.5" fill="#111827">OpenCode <tspan fill="#2459d3">Spices</tspan></text>
+<text x="73" y="201" font-size="32" font-weight="500" fill="#26364c">Small additions. Big difference.</text>
+<text x="74" y="270" font-size="20" fill="#475569">Plugins · Patches · Performance · Knowledge</text>
 </g>
-<g transform="translate(995 165)">
-<path d="M-67 -47 L-108 0 L-67 47 M67 -47 L108 0 L67 47" fill="none" stroke="#666e65" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="-24" cy="18" r="9" fill="#b48b54"/><circle cx="15" cy="-15" r="12" fill="#879783"/><circle cx="34" cy="27" r="6" fill="#bc8a78"/><circle cx="-13" cy="-43" r="5" fill="#c6a16c"/><circle cx="4" cy="53" r="4" fill="#a6ad98"/>
+<g transform="translate(815 56)">
+<g fill="none" stroke="#cbd5e1" stroke-width="1.6"><path d="M0 109 H56 M56 109 V35 H120 M56 109 H120 M56 109 V183 H120 M120 35 H184 V109 H248 M120 109 H248 M120 183 H184 V109"/><path d="M248 109 H310"/></g>
+<g fill="#fff" stroke="#94a3b8" stroke-width="1.8"><rect x="-5" y="104" width="10" height="10" rx="2"/><rect x="115" y="30" width="10" height="10" rx="2"/><rect x="115" y="178" width="10" height="10" rx="2"/></g>
+<g stroke="#2459d3" stroke-width="2.5" fill="none"><path d="M56 109 H120 H248 H310 M120 109 V35 H184 M120 109 V183 H184"/></g>
+<rect x="45" y="98" width="22" height="22" rx="5" fill="#2459d3"/>
+<rect x="113" y="102" width="14" height="14" rx="3" fill="#2459d3"/>
+<g fill="#2459d3"><circle cx="184" cy="35" r="4"/><circle cx="184" cy="183" r="4"/><circle cx="248" cy="109" r="5"/><circle cx="310" cy="109" r="5"/></g>
+<rect x="35" y="88" width="42" height="42" rx="9" stroke="#2459d3" stroke-opacity=".24" fill="none"/>
 </g></svg>
