@@ -44,6 +44,14 @@ We focus on the bottlenecks that cost you time, not on adding features for their
 
 What keeps interrupting your work? Share reproducible observations and improvement proposals through [Issues](https://github.com/tyuryukov-tvs/opencode-spices/issues). Never include secrets, personal information or confidential logs.
 
-Founded by [Vladimir Tyuryukov](https://github.com/tyuryukov-tvs).
+## Engineering experience behind the project
+
+OpenCode Spices was founded by [Vladimir Tyuryukov](https://github.com/tyuryukov-tvs), a software systems architect and developer.
+
+**Don't spend hours solving problems someone has already solved.**
+
+Explore practical solutions, technical guides and engineering insights, from everyday automation to enterprise systems architecture.
+
+[Discover practical IT solutions — tvs-sm.ru](https://tvs-sm.ru/) (Russian-language blog) · [Author's GitHub](https://github.com/tyuryukov-tvs).
 
 Independent community initiative, not an official OpenCode project. Individual products retain their own repositories. Licensing for this repository is not yet established.
