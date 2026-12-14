@@ -6,38 +6,44 @@
 
 **Small additions. Big difference.**
 
-An independent umbrella project for plugins, patches, performance research and knowledge around [OpenCode](https://github.com/anomalyco/opencode). We aim to improve the OpenCode experience, not replace OpenCode or distribute an alternative build.
+## Spend your time solving problems, not managing your AI tools.
+
+Find previous solutions instead of starting over. Keep projects organized as your sessions multiply. Make interruptions less disruptive. Get more out of the tools and hardware you already have.
+
+OpenCode Spices is an independent initiative to make [OpenCode](https://github.com/anomalyco/opencode) more productive, reliable and comfortable to use — without replacing it or distributing an alternative build.
+
+## What we are working on
+
+| What you want | Our work | Availability |
+|---|---|---|
+| Start working without plugins getting in each other's way | [Plugin activation race — technical fix, PR #71064](https://github.com/anomalyco/opencode/pull/71064) | Proposed fix; see PR |
+| Get back to work after a restart instead of getting stuck in recovery | [Session recovery research](https://github.com/tyuryukov-tvs/opencode/blob/docs-session-recovery-exhaustion/review/session-recovery-exhaustion/en.md) · [Diagrams](https://github.com/tyuryukov-tvs/opencode/blob/docs-session-recovery-exhaustion/review/session-recovery-exhaustion/diagrams.md) | Draft under review |
+| Find the answer you already worked out in another conversation | SearchAll | In development; public release not verified |
+| Keep dozens of projects and hundreds of sessions manageable | Session Groups | Optimization research; public release not verified |
+
+These are intended user outcomes, not claims that every improvement is already available.
 
 ## Explore
 
-| Area | Purpose |
+| Area | Why it matters |
 |---|---|
-| Spices | Plugins and extensions |
-| Patches | Fixes and upstream contributions |
-| Boosters | Performance improvements |
-| Recipes | Verified workflows and configurations |
-| Lab | Engineering research |
-| Knowledge | Troubleshooting and knowledge base |
+| Spices | Make OpenCode fit your workflow with plugins and extensions |
+| Patches | Remove recurring friction through fixes contributed upstream |
+| Boosters | Get more from your existing hardware |
+| Recipes | Reuse verified workflows instead of rediscovering them |
+| Lab | Understand what slows you down and what actually helps |
+| Knowledge | Diagnose problems without starting from scratch |
 
-## Featured work
+## Small changes that earn their place
 
-| Work | Status |
-|---|---|
-| [RPC plugin activation race — PR #71064](https://github.com/anomalyco/opencode/pull/71064) | Proposed fix; see PR for current status |
-| [Session recovery exhaustion](https://github.com/tyuryukov-tvs/opencode/blob/docs-session-recovery-exhaustion/review/session-recovery-exhaustion/en.md) · [Diagrams](https://github.com/tyuryukov-tvs/opencode/blob/docs-session-recovery-exhaustion/review/session-recovery-exhaustion/diagrams.md) | Draft under review |
-| SearchAll | Development area; public release not verified |
-| Session Groups | Optimization research; public release not verified |
+We focus on the bottlenecks that cost you time, not on adding features for their own sake. Our approach combines Pareto, Goldratt's Theory of Constraints, measured results, minimal intervention, reuse and human–AI collaboration.
 
-## Engineering philosophy
+[How we choose and verify improvements](docs/philosophy.md).
 
-We apply the Pareto principle and Goldratt's Theory of Constraints to identify high-leverage improvements. We favor evidence, minimal intervention, reuse, upstream contributions and human–AI collaboration.
+## Help shape a better OpenCode experience
 
-[Read our engineering principles](docs/philosophy.md).
-
-## Participate
-
-Share reproducible observations and improvement proposals through [Issues](https://github.com/tyuryukov-tvs/opencode-spices/issues). Never include secrets, personal information or confidential logs.
+What keeps interrupting your work? Share reproducible observations and improvement proposals through [Issues](https://github.com/tyuryukov-tvs/opencode-spices/issues). Never include secrets, personal information or confidential logs.
 
 Founded by [Vladimir Tyuryukov](https://github.com/tyuryukov-tvs).
 
-An independent community initiative, not an official OpenCode project. Individual products retain their own repositories. Licensing for this repository is not yet established.
+Independent community initiative, not an official OpenCode project. Individual products retain their own repositories. Licensing for this repository is not yet established.
